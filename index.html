@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Gedi Poster</title><meta name="color-scheme" content="light dark"><style>
+<title>Gedi Poster – Schedule and publish your own TikTok videos</title><meta name="description" content="Gedi Poster is a small scheduling tool that uploads and publishes a creator's own videos to their own TikTok account using the TikTok Content Posting API."><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="icon" type="image/png" sizes="1024x1024" href="icon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="color-scheme" content="light dark"><style>
 :root{--bg:#fafafa;--fg:#16181d;--muted:#5b616e;--line:#e3e5ea;--accent:#d6204b}
 @media (prefers-color-scheme:dark){:root{--bg:#121316;--fg:#ececf0;--muted:#9aa0ad;--line:#2a2d34;--accent:#ff5c7f}}
 *{box-sizing:border-box}
@@ -18,17 +18,54 @@ a{color:var(--accent)}
 .meta{color:var(--muted);font-size:14px}
 footer{border-top:1px solid var(--line);padding-top:20px;padding-bottom:40px;color:var(--muted);font-size:14px}
 footer a{color:var(--muted)}
+.brand{display:inline-flex;align-items:center;gap:10px}.brand img{border-radius:7px}
+.hero{display:flex;gap:24px;align-items:center;margin-bottom:8px}
+.hero img{width:96px;height:96px;border-radius:22px;flex:none}
+.lead{font-size:1.15rem;color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:18px 0 0;padding:0;list-style:none}
+.grid li{border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.grid b{display:block;margin-bottom:4px}
+ol.steps{padding-left:22px}ol.steps li{margin:6px 0}
+.cta{display:inline-block;margin-top:10px;padding:10px 16px;border-radius:10px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
 </style></head>
-<body><header><a class="brand" href="index.html">Gedi Poster</a><nav><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav></header>
-<main><h1>Gedi Poster</h1>
-<p>Gedi Poster is a personal tool that uploads and schedules my own videos on my own TikTok account using the TikTok Content Posting API.</p>
-<h2>What it does</h2>
-<ul><li>Uploads videos that I created to my own TikTok account.</li>
-<li>Sets the caption and hashtags that I wrote and publishes the video at the time I chose.</li>
-<li>Notifies me when a video has been posted.</li></ul>
-<h2>What it does not do</h2>
-<ul><li>It does not post to accounts of other people.</li>
+<body><header><a class="brand" href="index.html"><img src="icon.png" alt="" width="28" height="28">Gedi Poster</a><nav><a href="index.html">Home</a><a href="#how-it-works">How it works</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav></header>
+<main>
+<div class="hero"><img src="icon.png" alt="Gedi Poster app icon"><div><h1>Gedi Poster</h1><p class="lead">Schedule and publish your own videos to your own TikTok account.</p></div></div>
+
+<h2>What Gedi Poster is</h2>
+<p>Gedi Poster is a small scheduling tool for a single creator. You prepare finished videos together with their captions and hashtags, choose a time, and Gedi Poster uploads and publishes them to your TikTok account at that time using the official TikTok Content Posting API. It is operated by an individual creator in Germany for his own TikTok accounts.</p>
+
+<h2>Features</h2>
+<ul class="grid">
+<li><b>Sign in with TikTok</b>You connect your own TikTok account through TikTok Login Kit. Gedi Poster never sees your TikTok password.</li>
+<li><b>Upload your videos</b>Finished MP4 videos are uploaded with the Content Posting API, either as a draft or as a direct post.</li>
+<li><b>Captions and hashtags</b>Each video keeps the caption and hashtags you wrote for it.</li>
+<li><b>Schedule</b>Pick fixed posting times, for example 13:00, 16:00 and 18:00, and the queue is published in order.</li>
+<li><b>Notifications</b>You get a short notification when a video has been posted or if an upload failed.</li>
+<li><b>Disconnect anytime</b>Revoke access in TikTok under Settings and privacy → Security and permissions → Apps and websites.</li>
+</ul>
+
+<h2 id="how-it-works">How it works</h2>
+<ol class="steps">
+<li>Sign in with TikTok and authorize Gedi Poster for your account (scopes: <code>user.info.basic</code>, <code>video.upload</code>, <code>video.publish</code>).</li>
+<li>Add your finished videos to the queue, each with its caption and hashtags.</li>
+<li>Choose the posting times.</li>
+<li>At each posting time Gedi Poster uploads the next video to your account and publishes it, or saves it as a draft for you to finish in the TikTok app.</li>
+<li>You receive a notification with the result.</li>
+</ol>
+
+<h2>What Gedi Poster does not do</h2>
+<ul>
+<li>It does not post to accounts of other people.</li>
 <li>It does not read, collect or sell data of other TikTok users.</li>
-<li>It does not comment, follow, like or send messages.</li></ul>
-<p>Read the <a href="privacy.html">Privacy Policy</a> and the <a href="terms.html">Terms of Service</a>.</p></main>
-<footer>Gedi Poster &middot; Contact: <a href="mailto:emadavison77@icloud.com">emadavison77@icloud.com</a></footer></body></html>
+<li>It does not comment, follow, like or send messages.</li>
+<li>It does not change videos: what you prepared is exactly what gets posted.</li>
+</ul>
+
+<h2>Your data</h2>
+<p>Gedi Poster only stores the access tokens that TikTok issues for your account and the videos and captions you queue yourself. Details are in the <a href="privacy.html">Privacy Policy</a>; the rules of use are in the <a href="terms.html">Terms of Service</a>.</p>
+
+<h2>Contact</h2>
+<p>Questions or deletion requests: <a href="mailto:emadavison77@icloud.com">emadavison77@icloud.com</a></p>
+</main>
+<footer>Gedi Poster &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Service</a> &middot; Contact: <a href="mailto:emadavison77@icloud.com">emadavison77@icloud.com</a></footer></body></html>
